@@ -248,7 +248,7 @@ export const projectsData = [
     longDesc:
       "An enterprise analytics platform where users describe what they want to know in plain English and the system generates optimized SQL, executes it, and renders beautiful visualizations. Built with a Python backend using LangChain for query generation and Next.js for the interactive dashboard.",
     tech: ["Next.js", "Python", "LangChain", "PostgreSQL", "Neon DB", "Recharts", "FastAPI", "TypeScript"],
-    github: "https://github.com/krishna2700/Full-Stack-Prototype-Test-Mini-InsightOps-",
+    github: "https://github.com/krishna2700/insightops-ai",
     live: "https://full-stack-prototype-eta.vercel.app",
     image: "",
     featured: true,
@@ -398,7 +398,7 @@ export const projectsData = [
     longDesc:
       "Teams write prompts like code: version-controlled, peer-reviewed, and tested. PromptForge runs every prompt change against golden datasets across multiple LLM providers via a unified gateway, scores outputs with LLM-as-judge and custom rubrics, and blocks merges on regressions. Includes a visual diff view for prompt + output changes side by side.",
     tech: ["Next.js", "Node.js", "PostgreSQL", "TypeScript", "OpenAI", "Anthropic API", "Tailwind CSS", "Docker"],
-    github: "https://github.com/krishna2700/promptforge-eval-platform",
+    github: "https://github.com/krishna2700/promptforge",
     live: "",
     image: "",
     featured: false,
@@ -413,12 +413,42 @@ export const projectsData = [
     longDesc:
       "A conversational commerce layer for e-commerce storefronts. Customers describe what they need in plain language; the agent queries live MongoDB inventory, applies a hybrid recommendation engine (collaborative filtering + embedding similarity), and completes checkout hand-off. A separate forecasting service predicts stock-outs from historical order data to feed merchandising decisions.",
     tech: ["React.js", "Node.js", "Express", "MongoDB", "OpenAI", "Redux", "Stripe", "Tailwind CSS"],
-    github: "https://github.com/krishna2700/shopsense-ai-copilot",
+    github: "https://github.com/krishna2700/shopsense-ai",
     live: "",
     image: "",
     featured: false,
     category: "ai",
     order: 12,
+  },
+  {
+    id: "14",
+    title: "Multi-Model AI Workspace",
+    description:
+      "Self-hosted workspace to chat with, compare, and track usage across multiple LLM providers from one app — real auth, streaming replies, side-by-side model comparison, and a cost/latency usage dashboard.",
+    longDesc:
+      "A unified interface and backend for working across LLM providers instead of juggling separate tabs: JWT auth with per-user workspaces, token-by-token streaming chat, a model-comparison endpoint that sends one prompt to N models in parallel, a usage dashboard aggregating real cost/latency/token data, and a ModelRouter with provider fallback — all behind a ProviderAdapter interface so adding a new LLM vendor never touches the conversation engine.",
+    tech: ["Next.js", "FastAPI", "PostgreSQL", "Redis", "OpenAI", "Anthropic API", "Docker", "TypeScript"],
+    github: "https://github.com/krishna2700/multi-model-ai-workspace",
+    live: "",
+    image: "",
+    featured: false,
+    category: "ai",
+    order: 13,
+  },
+  {
+    id: "15",
+    title: "Yogapratishthan — Yoga Center Management System",
+    description:
+      "A live, in-production admin tool replacing the paper register for a single-instructor yoga studio — attendance, session scheduling, vacations, and renewals all driven by one source-of-truth session engine.",
+    longDesc:
+      "Digitizes the entire workflow of running a yoga studio: a public self-service admission form that lands in an admin review inbox, an attendance register with a spreadsheet-style month-by-batch grid, make-up classes that auto-expire, center-wide and per-student vacations that automatically reschedule every affected session, and computed reminders for low sessions, expiring memberships, and birthdays. The core design decision: a student's remaining sessions are never a counter — every class is a real Session row, so attendance, make-ups, vacations, and renewals are all just operations on one source of truth instead of counter arithmetic that can drift. Shipped as a web app plus thin Electron (macOS) and Capacitor (Android) wrappers pointing at the same production deployment.",
+    tech: ["Next.js", "Prisma", "PostgreSQL", "TypeScript", "Tailwind CSS", "Electron", "Capacitor"],
+    github: "https://github.com/krishna2700/yogapratishthan",
+    live: "https://yogapratishthan.vercel.app",
+    image: "",
+    featured: true,
+    category: "fullstack",
+    order: 14,
   },
 ];
 
