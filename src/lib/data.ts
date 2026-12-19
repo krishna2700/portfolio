@@ -337,8 +337,8 @@ export const projectsData = [
       "AI-powered DevOps monitoring platform that predicts deployment failures, analyzes logs with NLP, and provides intelligent incident response recommendations.",
     longDesc:
       "A next-generation DevOps platform that uses ML models to predict deployment failures before they happen by analyzing historical CI/CD data. Features real-time log analysis with NLP anomaly detection, automated incident classification, and AI-generated runbooks for faster resolution.",
-    tech: ["Next.js", "Python", "FastAPI", "PostgreSQL", "Redis", "Docker", "Kubernetes", "OpenAI"],
-    github: "https://github.com/krishna2700",
+    tech: ["Next.js", "Python", "FastAPI", "PostgreSQL", "Redis", "Docker", "Kubernetes", "OpenAI", "Anthropic API"],
+    github: "https://github.com/krishna2700/devops-intelligence-dashboard",
     live: "",
     image: "",
     featured: false,
