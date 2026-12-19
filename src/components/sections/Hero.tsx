@@ -257,7 +257,7 @@ export default function Hero({ data, about }: HeroProps) {
               {/* Floating AI chips */}
               {floatingChips.map((chip) => (
                 <motion.div
-                  key={chip.label}
+                  key={`${chip.label}-${chip.sub}`}
                   initial={{ opacity: 0, scale: 0.8, y: 8 }}
                   animate={{ opacity: 1, scale: 1, y: 0 }}
                   transition={{ duration: 0.6, ease, delay: chip.delay }}

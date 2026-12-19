@@ -257,6 +257,41 @@ export default function Projects({ data }: ProjectsProps) {
                               technologies used
                             </div>
                           </div>
+
+                          {/* Links — repo / live demo */}
+                          {(p.github || p.live) && (
+                            <div className="flex flex-col gap-2 mt-1">
+                              {p.github && (
+                                <a
+                                  href={p.github}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  onClick={(e) => e.stopPropagation()}
+                                  className="btn-ghost group flex items-center justify-center gap-2 text-[13px]"
+                                >
+                                  View code
+                                  <span className="opacity-60 group-hover:opacity-100 transition-opacity">
+                                    ↗
+                                  </span>
+                                </a>
+                              )}
+                              {p.live && (
+                                <a
+                                  href={p.live}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  onClick={(e) => e.stopPropagation()}
+                                  className="flex items-center justify-center gap-2 text-[13px] font-mono px-4 py-2.5 rounded-lg border transition-colors"
+                                  style={{ borderColor: `${accent}40`, color: accent }}
+                                >
+                                  Live demo
+                                  <span className="opacity-60 group-hover:opacity-100 transition-opacity">
+                                    ↗
+                                  </span>
+                                </a>
+                              )}
+                            </div>
+                          )}
                         </div>
                       </div>
                     </motion.div>
