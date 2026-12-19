@@ -233,7 +233,7 @@ export const projectsData = [
     longDesc:
       "Built a sophisticated AI chat platform that orchestrates multiple LLM providers (OpenAI, Claude, Gemini, Mistral) with intelligent model routing based on query complexity. Features include real-time streaming, conversation memory, RAG-powered document Q&A, and a multi-tenant architecture serving 10k+ concurrent users.",
     tech: ["Next.js", "FastAPI", "WebSockets", "Redis", "PostgreSQL", "LangChain", "OpenAI", "Docker"],
-    github: "https://github.com/krishna2700/MERN-chat",
+    github: "https://github.com/krishna2700/neural-chat",
     live: "https://full-stack-prototype-eta.vercel.app",
     image: "",
     featured: true,
@@ -263,7 +263,7 @@ export const projectsData = [
     longDesc:
       "A production RAG pipeline built with LangChain, Pinecone vector DB, and FastAPI. Supports multi-format document ingestion (PDF, DOCX, HTML, Markdown), semantic chunking, hybrid search (BM25 + vector), and streaming responses. Deployed on AWS with auto-scaling and 99.9% uptime SLA.",
     tech: ["Python", "FastAPI", "LangChain", "Pinecone", "OpenAI", "Redis", "AWS", "Docker"],
-    github: "https://github.com/krishna2700/agent-trial",
+    github: "https://github.com/krishna2700/rag-knowledge-engine",
     live: "",
     image: "",
     featured: true,
@@ -308,7 +308,7 @@ export const projectsData = [
     longDesc:
       "An intelligent code review automation tool that integrates with GitHub webhooks to analyze every pull request. Uses GPT-4 to detect security vulnerabilities, performance bottlenecks, and style violations. Generates structured review comments with severity ratings and fix suggestions, reducing review time by 60%.",
     tech: ["Python", "FastAPI", "OpenAI GPT-4", "GitHub API", "Webhooks", "PostgreSQL", "Docker", "Redis"],
-    github: "https://github.com/krishna2700/agent-trial",
+    github: "",
     live: "",
     image: "",
     featured: false,
