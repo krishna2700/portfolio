@@ -382,7 +382,7 @@ export const projectsData = [
       "Self-correcting research agent that crawls, cross-references, and synthesizes answers across hundreds of documents with inline citations — agentic RAG done right.",
     longDesc:
       "Goes beyond single-shot RAG: a LangGraph-orchestrated agent plans its own research steps, retrieves from a pgvector-backed corpus, critiques its own draft answers against sources, and re-retrieves when confidence is low. Supports PDF/DOCX/web ingestion, hybrid BM25 + vector search, and every claim in the final answer links back to its source passage.",
-    tech: ["Python", "FastAPI", "PostgreSQL", "pgvector", "LangGraph", "OpenAI", "Celery", "Docker"],
+    tech: ["Python", "FastAPI", "Next.js", "PostgreSQL", "pgvector", "LangGraph", "OpenAI", "Anthropic API", "Celery", "Docker"],
     github: "https://github.com/krishna2700/documind-agentic-rag",
     live: "",
     image: "",
